@@ -1,4 +1,4 @@
-path: /home/runner/work/repository-index/repository-index/build/mocaccino-community-repository-20261114175221.package.tar.gz
+path: /home/runner/work/repository-index/repository-index/build/mocaccino-desktop-repository-20261123093731.package.tar.gz
 dependencies: []
 compilespec:
     steps:
@@ -11,8 +11,8 @@ compilespec:
     seed: quay.io/mocaccino/extra:master
     package:
         id: 0
-        name: mocaccino-community
-        version: "20261114175221"
+        name: mocaccino-desktop
+        version: "20261123093731"
         category: repository
         useflags: []
         state: ""
@@ -25,15 +25,15 @@ compilespec:
         description: ""
         uri: []
         license: ""
-        buildtimestamp: 2026-11-14 18:32:01.639922929 +0000 UTC m=+29.190343714
+        buildtimestamp: 2026-11-23 09:01:37.807885411 +0000 UTC m=+58.617690608
         labels: {}
         treedir: /home/runner/work/repository-index/repository-index/packages
         origindockerfile: ""
     sourceassertion:
         - package:
             id: 0
-            name: mocaccino-community
-            version: "20261114175221"
+            name: mocaccino-desktop
+            version: "20261123093731"
             category: repository
             useflags: []
             state: ""
@@ -52,8 +52,8 @@ compilespec:
             origindockerfile: ""
           value: true
           hash:
-            buildhash: 03114cf94931948d085999c8524a19913ed96506d2985b70ffe4f1bef150ad5d
-            packagehash: 6ff47d3e2212cd5279153e049f93c04066111337c2046146fa70a8206d474f30
+            buildhash: 13ca98f3fa221d41cc169c07a5b2443a56ef3bf6ad8790313d38cc01c1931c61
+            packagehash: af20d1f0a3525410b57408868691d0d3544f9a281622f2c0877dedbe286ec499
     package_dir: /repo
     retrieve: []
     outputpath: /home/runner/work/repository-index/repository-index/build
@@ -76,8 +76,8 @@ compilespec:
         buildvaluesfile: []
         buildvalues:
             - category: repository
-              name: mocaccino-community
-              version: "20261114175221"
+              name: mocaccino-desktop
+              version: "20261123093731"
         packagetargetonly: false
         rebuild: false
         backendargs: []
@@ -92,16 +92,16 @@ compilespec:
     copy: []
     requires_final_images: false
 checksums:
-    sha256: f1b25f0847c8e937352b0a60db09395b65a0e8ecab045e6029f9c5f86fca07c1
+    sha256: cec9ee86070e51eeff4a7a7a2cd106bdbe1fc724b550839375f48ffb1b5c6d16
 sourceassertion: []
 compressiontype: gzip
 files:
-    - etc/luet/repos.conf.d/mocaccino-community.yml
+    - etc/luet/repos.conf.d/mocaccino-desktop.yml
 packagecacheimage: ""
 runtime:
     id: 0
-    name: mocaccino-community
-    version: "20261114175221"
+    name: mocaccino-desktop
+    version: "20261123093731"
     category: repository
     useflags: []
     state: ""
