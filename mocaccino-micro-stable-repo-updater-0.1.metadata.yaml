@@ -4,7 +4,7 @@ compilespec:
     env: []
     prelude: []
     image: ""
-    seed: mocaccinoos/rindex-amd64-cache:fd2fdc3f7d79b5adaf6c28ed6f2e66f639e6fc003e547ebeaa081ae828b4f26c
+    seed: mocaccinoos/rindex-amd64-cache:b3fd94c14bf387ab71cfabf6c0715d2a24b98695b7f51e05277a7a076582550d
     package:
         id: 0
         name: mocaccino-micro-stable
@@ -40,7 +40,7 @@ compilespec:
         description: ""
         uri: []
         license: ""
-        buildtimestamp: 2026-11-27 14:18:54.080200681 +0000 UTC m=+70.131448842
+        buildtimestamp: 2026-11-29 20:34:20.960284724 +0000 UTC m=+59.514797705
         labels: {}
         treedir: /home/runner/work/repository-index/repository-index/packages
         origindockerfile: ""
@@ -77,8 +77,8 @@ compilespec:
             origindockerfile: ""
           value: true
           hash:
-            buildhash: f1cf60580f12b5f519eb1806fdca4c03f8d0cf74e231613b8cec9ee98061eb0a
-            packagehash: fd2fdc3f7d79b5adaf6c28ed6f2e66f639e6fc003e547ebeaa081ae828b4f26c
+            buildhash: acfe5e3e937ffe5492eb6566a058164b3338dc0002a2303ba1237d394d634ac5
+            packagehash: b3fd94c14bf387ab71cfabf6c0715d2a24b98695b7f51e05277a7a076582550d
         - package:
             id: 0
             name: mocaccino-micro-stable
@@ -120,8 +120,8 @@ compilespec:
             origindockerfile: ""
           value: true
           hash:
-            buildhash: fd2fdc3f7d79b5adaf6c28ed6f2e66f639e6fc003e547ebeaa081ae828b4f26c
-            packagehash: d1aa10658a1a15c879364b6df48df2739632712f5beb7aad3a76af58d352d52b
+            buildhash: b3fd94c14bf387ab71cfabf6c0715d2a24b98695b7f51e05277a7a076582550d
+            packagehash: 65d18d84eee4df4871fbdc22f96a2e2610fcb48f8d5e76920ad2f7f43f46eb3c
     package_dir: ""
     retrieve: []
     outputpath: /home/runner/work/repository-index/repository-index/build

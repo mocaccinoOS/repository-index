@@ -1,20 +1,20 @@
-path: /home/runner/work/repository-index/repository-index/build/mocaccino-community-stable-repo-updater-26.11+8.package.tar.gz
+path: /home/runner/work/repository-index/repository-index/build/mocaccino-desktop-stable-repo-updater-26.11+9.package.tar.gz
 dependencies: []
 compilespec:
     env: []
     prelude: []
     image: ""
-    seed: mocaccinoos/rindex-amd64-cache:2f9b5d500852a423bcb3aebe392beb705bf0dfcf42afbd8e25fd7343bc950b42
+    seed: mocaccinoos/rindex-amd64-cache:b88ad5ec7bd11cdf944afc93adeb87634bda1e7a2ad168c9a1197dd37c334004
     package:
         id: 0
-        name: mocaccino-community-stable
-        version: 26.11+8
+        name: mocaccino-desktop-stable
+        version: 26.11+9
         category: repo-updater
         useflags: []
         state: ""
         packagerequires:
             - id: 0
-              name: mocaccino-community-stable
+              name: mocaccino-desktop-stable
               version: '>=0'
               category: repository
               useflags: []
@@ -40,15 +40,15 @@ compilespec:
         description: ""
         uri: []
         license: ""
-        buildtimestamp: 2026-11-27 14:18:35.940166906 +0000 UTC m=+51.991415076
+        buildtimestamp: 2026-11-29 20:34:10.022734829 +0000 UTC m=+48.577247800
         labels: {}
         treedir: /home/runner/work/repository-index/repository-index/packages
         origindockerfile: ""
     sourceassertion:
         - package:
             id: 0
-            name: mocaccino-community-stable
-            version: "20261127062124"
+            name: mocaccino-desktop-stable
+            version: "20261129212356"
             category: repository
             useflags: []
             state: ""
@@ -65,30 +65,30 @@ compilespec:
             labels:
                 autobump.arch: amd64
                 autobump.hook: |
-                    skopeo list-tags docker://quay.io/mocaccino/mocaccino-community | jq -rc '.Tags | map(select(. | contains("-repository.yaml"))) | sort | .[-1]'
+                    skopeo list-tags docker://quay.io/mocaccino/desktop | jq -rc '.Tags | map(select(. | contains("-repository.yaml"))) | sort | .[-1]'
                 autobump.prefix: prefix
                 autobump.revdeps: "true"
                 autobump.strategy: custom
                 autobump.string_replace: '{ "prefix": "" }'
                 autobump.version_hook: |
-                    skopeo list-tags docker://quay.io/mocaccino/mocaccino-community | jq -rc '.Tags | map(select(. | contains("-repository.yaml"))) | sort | .[-1]' | sed "s/-repository.yaml//g"
-                package.version: 20261127062124-repository.yaml
+                    skopeo list-tags docker://quay.io/mocaccino/desktop | jq -rc '.Tags | map(select(. | contains("-repository.yaml"))) | sort | .[-1]' | sed "s/-repository.yaml//g"
+                package.version: 20261129212356-repository.yaml
             treedir: /home/runner/work/repository-index/repository-index/packages
             origindockerfile: ""
           value: true
           hash:
-            buildhash: fe77da6f435031520512d0e840b26a834343b60c3ed75a38dbbb471d7e5d46b7
-            packagehash: 2f9b5d500852a423bcb3aebe392beb705bf0dfcf42afbd8e25fd7343bc950b42
+            buildhash: c10791db2a6f36334784b80a8f2c3bca1e2f356765054e745bfe27d0616d2a7f
+            packagehash: b88ad5ec7bd11cdf944afc93adeb87634bda1e7a2ad168c9a1197dd37c334004
         - package:
             id: 0
-            name: mocaccino-community-stable
-            version: 26.11+8
+            name: mocaccino-desktop-stable
+            version: 26.11+9
             category: repo-updater
             useflags: []
             state: ""
             packagerequires:
                 - id: 0
-                  name: mocaccino-community-stable
+                  name: mocaccino-desktop-stable
                   version: '>=0'
                   category: repository
                   useflags: []
@@ -120,8 +120,8 @@ compilespec:
             origindockerfile: ""
           value: true
           hash:
-            buildhash: 2f9b5d500852a423bcb3aebe392beb705bf0dfcf42afbd8e25fd7343bc950b42
-            packagehash: 6c489cacd0ccb2422b6b5971ff27256ec8a6a498804af3e0009fa1e891e89ca4
+            buildhash: b88ad5ec7bd11cdf944afc93adeb87634bda1e7a2ad168c9a1197dd37c334004
+            packagehash: 1b316e5f2ead1108388164c938a613f2ed9ebfbfdb836dec90fb2fba87d68fbb
     package_dir: ""
     retrieve: []
     outputpath: /home/runner/work/repository-index/repository-index/build
@@ -144,15 +144,15 @@ compilespec:
         buildvaluesfile: []
         buildvalues:
             - category: repo-updater
-              name: mocaccino-community-stable
+              name: mocaccino-desktop-stable
               requires:
                 - category: repository
-                  name: mocaccino-community-stable
+                  name: mocaccino-desktop-stable
                   version: '>=0'
                 - category: mocaccino
                   name: cli
                   version: '>=0'
-              version: 26.11+8
+              version: 26.11+9
         packagetargetonly: false
         rebuild: false
         backendargs: []
@@ -174,14 +174,14 @@ files: []
 packagecacheimage: ""
 runtime:
     id: 0
-    name: mocaccino-community-stable
-    version: 26.11+8
+    name: mocaccino-desktop-stable
+    version: 26.11+9
     category: repo-updater
     useflags: []
     state: ""
     packagerequires:
         - id: 0
-          name: mocaccino-community-stable
+          name: mocaccino-desktop-stable
           version: '>=0'
           category: repository
           useflags: []
