@@ -1,4 +1,4 @@
-path: /home/runner/work/repository-index/repository-index/build/mocaccino-desktop-repository-20261201013332.package.tar.gz
+path: /home/runner/work/repository-index/repository-index/build/mocaccino-desktop-repository-20261201180704.package.tar.gz
 dependencies: []
 compilespec:
     steps:
@@ -12,7 +12,7 @@ compilespec:
     package:
         id: 0
         name: mocaccino-desktop
-        version: "20261201013332"
+        version: "20261201180704"
         category: repository
         useflags: []
         state: ""
@@ -25,7 +25,7 @@ compilespec:
         description: ""
         uri: []
         license: ""
-        buildtimestamp: 2026-12-01 09:23:37.846432152 +0000 UTC m=+39.308416948
+        buildtimestamp: 2026-12-01 18:04:19.764385579 +0000 UTC m=+62.594865465
         labels: {}
         treedir: /home/runner/work/repository-index/repository-index/packages
         origindockerfile: ""
@@ -33,7 +33,7 @@ compilespec:
         - package:
             id: 0
             name: mocaccino-desktop
-            version: "20261201013332"
+            version: "20261201180704"
             category: repository
             useflags: []
             state: ""
@@ -52,8 +52,8 @@ compilespec:
             origindockerfile: ""
           value: true
           hash:
-            buildhash: ad70a62112403bfb3167c93ebc362539ca22f346c7fe8fcd5abaf8543a985fa4
-            packagehash: 214c7cd61643d5b3cd2dfae786d230d3258e4697ba18f5be52e8b2d4fd065731
+            buildhash: 9291f1f5e830b85ce59c3959d9e437292499d239758779c2a1491bcb36e33277
+            packagehash: b976adc6cfb8292e4d1651b15289f65d6af9dddbdf211fe20fa5f82482dd409c
     package_dir: /repo
     retrieve: []
     outputpath: /home/runner/work/repository-index/repository-index/build
@@ -77,7 +77,7 @@ compilespec:
         buildvalues:
             - category: repository
               name: mocaccino-desktop
-              version: "20261201013332"
+              version: "20261201180704"
         packagetargetonly: false
         rebuild: false
         backendargs: []
@@ -92,7 +92,7 @@ compilespec:
     copy: []
     requires_final_images: false
 checksums:
-    sha256: 738338d2850e5233155af764d61c6a054f4aa5fdbd35fbdf9f48b7946a38c17a
+    sha256: c9d5d177683ee08ad867bd071313f10ff23faff074eb7e05928dc4e21d8cf768
 sourceassertion: []
 compressiontype: gzip
 files:
@@ -101,7 +101,7 @@ packagecacheimage: ""
 runtime:
     id: 0
     name: mocaccino-desktop
-    version: "20261201013332"
+    version: "20261201180704"
     category: repository
     useflags: []
     state: ""

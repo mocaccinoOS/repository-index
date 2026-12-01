@@ -4,7 +4,7 @@ compilespec:
     env: []
     prelude: []
     image: ""
-    seed: mocaccinoos/rindex-amd64-cache:421105b104a4a1b2d3d7ee2e0e85fb0ca99c25c08633e7d5b18e29511497ebf5
+    seed: mocaccinoos/rindex-amd64-cache:d8e74e00ab7c2f608e8a675a3f94e06ac278ce7efe744645229b1a6638d5d1bc
     package:
         id: 0
         name: mocaccino-desktop-stable
@@ -40,7 +40,7 @@ compilespec:
         description: ""
         uri: []
         license: ""
-        buildtimestamp: 2026-12-01 09:23:58.137939489 +0000 UTC m=+59.599924285
+        buildtimestamp: 2026-12-01 18:04:03.445759715 +0000 UTC m=+46.276239592
         labels: {}
         treedir: /home/runner/work/repository-index/repository-index/packages
         origindockerfile: ""
@@ -48,7 +48,7 @@ compilespec:
         - package:
             id: 0
             name: mocaccino-desktop-stable
-            version: "20261201013332"
+            version: "20261201180704"
             category: repository
             useflags: []
             state: ""
@@ -72,13 +72,13 @@ compilespec:
                 autobump.string_replace: '{ "prefix": "" }'
                 autobump.version_hook: |
                     skopeo list-tags docker://quay.io/mocaccino/desktop | jq -rc '.Tags | map(select(. | contains("-repository.yaml"))) | sort | .[-1]' | sed "s/-repository.yaml//g"
-                package.version: 20261201013332-repository.yaml
+                package.version: 20261201180704-repository.yaml
             treedir: /home/runner/work/repository-index/repository-index/packages
             origindockerfile: ""
           value: true
           hash:
-            buildhash: 1adfd0361b0c15609eac38883795f9e181136fa926fbf5888f8f947254ba873e
-            packagehash: 421105b104a4a1b2d3d7ee2e0e85fb0ca99c25c08633e7d5b18e29511497ebf5
+            buildhash: 0d9c9f2cd274f6f5ff7d0d545ffcef6a3ffbd805a6ad42e384c1dd8da92fb4c2
+            packagehash: d8e74e00ab7c2f608e8a675a3f94e06ac278ce7efe744645229b1a6638d5d1bc
         - package:
             id: 0
             name: mocaccino-desktop-stable
@@ -120,8 +120,8 @@ compilespec:
             origindockerfile: ""
           value: true
           hash:
-            buildhash: 421105b104a4a1b2d3d7ee2e0e85fb0ca99c25c08633e7d5b18e29511497ebf5
-            packagehash: 8bf86570a96b01442cbc78ebae998158c7a1f393dc9cf7ab30ce8c26758c8175
+            buildhash: d8e74e00ab7c2f608e8a675a3f94e06ac278ce7efe744645229b1a6638d5d1bc
+            packagehash: 082e2531c67f73b53584a22302b9d74137fbbd1338026bcaaf28db1d453ec299
     package_dir: ""
     retrieve: []
     outputpath: /home/runner/work/repository-index/repository-index/build
