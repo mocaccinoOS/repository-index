@@ -1,4 +1,4 @@
-path: /home/runner/work/repository-index/repository-index/build/mocaccino-community-repository-20261222101402.package.tar.gz
+path: /home/runner/work/repository-index/repository-index/build/mocaccino-community-repository-20261229175724.package.tar.gz
 dependencies: []
 compilespec:
     steps:
@@ -12,7 +12,7 @@ compilespec:
     package:
         id: 0
         name: mocaccino-community
-        version: "20261222101402"
+        version: "20261229175724"
         category: repository
         useflags: []
         state: ""
@@ -25,7 +25,7 @@ compilespec:
         description: ""
         uri: []
         license: ""
-        buildtimestamp: 2026-12-22 16:17:42.984956891 +0000 UTC m=+42.314286030
+        buildtimestamp: 2026-12-29 18:50:58.355586509 +0000 UTC m=+18.269273320
         labels: {}
         treedir: /home/runner/work/repository-index/repository-index/packages
         origindockerfile: ""
@@ -33,7 +33,7 @@ compilespec:
         - package:
             id: 0
             name: mocaccino-community
-            version: "20261222101402"
+            version: "20261229175724"
             category: repository
             useflags: []
             state: ""
@@ -52,8 +52,8 @@ compilespec:
             origindockerfile: ""
           value: true
           hash:
-            buildhash: fe1ce62cee645737c45b8c1f25360751943168cb0e6ea19375d93d002f48e9ef
-            packagehash: c6c62923cda5bde0d13c87d327120bccaa70a4af17722cc52d91dbe16b23fd14
+            buildhash: 81270b267663c0dd1de8fcbaf2b78ddbad5847254a9558d0daf72971338a6b82
+            packagehash: 69fd33be78dfd2b7692da76207ca7fda4d2031e6886d789e1f13cbd107bcfc1d
     package_dir: /repo
     retrieve: []
     outputpath: /home/runner/work/repository-index/repository-index/build
@@ -77,7 +77,7 @@ compilespec:
         buildvalues:
             - category: repository
               name: mocaccino-community
-              version: "20261222101402"
+              version: "20261229175724"
         packagetargetonly: false
         rebuild: false
         backendargs: []
@@ -92,7 +92,7 @@ compilespec:
     copy: []
     requires_final_images: false
 checksums:
-    sha256: 3c7fc2cd0624ec2d1a26ac3e3f307ee0102446ea844f9334284776bae99f63c1
+    sha256: 7cc5e76f3f2b94beadbbb30885156535d6d746cae964d3a245d2925806c82dce
 sourceassertion: []
 compressiontype: gzip
 files:
@@ -101,7 +101,7 @@ packagecacheimage: ""
 runtime:
     id: 0
     name: mocaccino-community
-    version: "20261222101402"
+    version: "20261229175724"
     category: repository
     useflags: []
     state: ""
