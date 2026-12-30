@@ -1,14 +1,14 @@
-path: /home/runner/work/repository-index/repository-index/build/mocaccino-community-stable-repo-updater-26.12+8.package.tar.gz
+path: /home/runner/work/repository-index/repository-index/build/mocaccino-community-stable-repo-updater-26.12+9.package.tar.gz
 dependencies: []
 compilespec:
     env: []
     prelude: []
     image: ""
-    seed: mocaccinoos/rindex-amd64-cache:1b26428c141b178abda0d192ba07d5404fd667fd7aa91977f9c45f08e36d2671
+    seed: mocaccinoos/rindex-amd64-cache:66299b89fb7cd7293845a545d966e9eeba635918be4152dc7b1f3a2ba023fb31
     package:
         id: 0
         name: mocaccino-community-stable
-        version: 26.12+8
+        version: 26.12+9
         category: repo-updater
         useflags: []
         state: ""
@@ -40,7 +40,7 @@ compilespec:
         description: ""
         uri: []
         license: ""
-        buildtimestamp: 2026-12-29 18:51:48.705867358 +0000 UTC m=+68.619554170
+        buildtimestamp: 2026-12-30 11:37:05.96680726 +0000 UTC m=+35.875034273
         labels: {}
         treedir: /home/runner/work/repository-index/repository-index/packages
         origindockerfile: ""
@@ -48,7 +48,7 @@ compilespec:
         - package:
             id: 0
             name: mocaccino-community-stable
-            version: "20261229175724"
+            version: "20261230084717"
             category: repository
             useflags: []
             state: ""
@@ -72,17 +72,17 @@ compilespec:
                 autobump.string_replace: '{ "prefix": "" }'
                 autobump.version_hook: |
                     skopeo list-tags docker://quay.io/mocaccino/mocaccino-community | jq -rc '.Tags | map(select(. | contains("-repository.yaml"))) | sort | .[-1]' | sed "s/-repository.yaml//g"
-                package.version: 20261229175724-repository.yaml
+                package.version: 20261230084717-repository.yaml
             treedir: /home/runner/work/repository-index/repository-index/packages
             origindockerfile: ""
           value: true
           hash:
-            buildhash: d9aed44fca263334345420dec7c5cb87bb5bf9e001d496907fdb36b99e9e062e
-            packagehash: 1b26428c141b178abda0d192ba07d5404fd667fd7aa91977f9c45f08e36d2671
+            buildhash: a38ee1df3f2c4c974719b256df357aba4d7fc1782d93bfae8e0669f0a902ad08
+            packagehash: 66299b89fb7cd7293845a545d966e9eeba635918be4152dc7b1f3a2ba023fb31
         - package:
             id: 0
             name: mocaccino-community-stable
-            version: 26.12+8
+            version: 26.12+9
             category: repo-updater
             useflags: []
             state: ""
@@ -120,8 +120,8 @@ compilespec:
             origindockerfile: ""
           value: true
           hash:
-            buildhash: 1b26428c141b178abda0d192ba07d5404fd667fd7aa91977f9c45f08e36d2671
-            packagehash: db7087cb473fa185faff04a6a3ffaeb2498cf3739fda2e34b5629f376fb61ecb
+            buildhash: 66299b89fb7cd7293845a545d966e9eeba635918be4152dc7b1f3a2ba023fb31
+            packagehash: a10460ebd15e9072e4eb5b6b97103fa74106c645cef3a71938fb496698198b57
     package_dir: ""
     retrieve: []
     outputpath: /home/runner/work/repository-index/repository-index/build
@@ -152,7 +152,7 @@ compilespec:
                 - category: mocaccino
                   name: cli
                   version: '>=0'
-              version: 26.12+8
+              version: 26.12+9
         packagetargetonly: false
         rebuild: false
         backendargs: []
@@ -175,7 +175,7 @@ packagecacheimage: ""
 runtime:
     id: 0
     name: mocaccino-community-stable
-    version: 26.12+8
+    version: 26.12+9
     category: repo-updater
     useflags: []
     state: ""
